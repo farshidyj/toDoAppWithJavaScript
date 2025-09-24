@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>To Do App</title>
+    <link rel="stylesheet" href="./css/style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1>To Do App</h1>
+
+      <div class="input-container">
+        <input
+          class="input"
+          id="task-input"
+          placeholder="add a to do !"
+          type="text"
+        />
+        <input class="input" id="date-input" type="date" />
+        <button id="add-button">Add</button>
+        <button id="edit-button">Edit</button>
+      </div>
+
+      <div class="todo-operations">
+        <div>
+          <button class="operator-buttons">All</button>
+          <button class="operator-buttons">Completed</button>
+          <button class="operator-buttons">Pending</button>
+        </div>
+          <button class="delete-all">Delete All</button>
+
+      </div>
+    </div>
+
+    <div id="alert-message"></div>
+
+    <table>
+      <thead>
+        <tr>
+          <th>Task</th>
+          <th>Date</th>
+          <th>Status</th>
+          <th>Actions</th>
+        </tr>
+      </thead>
+      <tbody></tbody>
+    </table>
+
+    <script src="./js/app.js"></script>
+  </body>
+</html>
